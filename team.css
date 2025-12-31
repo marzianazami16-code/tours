@@ -1,0 +1,314 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background-color: #fff;
+
+}
+
+
+
+/* Navbar Base */
+.custom-nav {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  transition: 0.3s;
+}
+
+.custom-nav.scrolled {
+  background: rgba(246, 244, 244, 0.6);
+  backdrop-filter: blur(20px);
+}
+
+/* Nav Links */
+.custom-link {
+  position: relative;
+  color: #111 !important;
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+/* Hover Border */
+.custom-link:hover {
+  color: #30b40c;
+  border-left: 2px solid #30b40c;
+  border-right: 2px solid #30b40c;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  
+}
+
+/* Dropdown */
+.custom-dropdown {
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(15px);
+  border-radius: 12px;
+  padding: 10px 0;
+  animation: dropdownFade 0.3s ease;
+}
+
+.custom-dropdown .dropdown-item {
+  color: #327812;
+  padding: 10px 18px;
+}
+
+.custom-dropdown .dropdown-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  
+}
+
+/* Animation */
+@keyframes dropdownFade {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* wrapper عکس */
+.img-wrapper {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #327812;
+  margin-bottom: 10px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  transition: transform 0.5s ease, box-shadow 0.5s ease;
+  position: relative;
+}
+
+/* عکس گرد */
+.img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+/* Hover روی عکس */
+.img-wrapper:hover img {
+  transform: scale(1.12) rotate(3deg);
+}
+
+/* overlay موج دامدار چند لایه */
+.wave-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+/* لایه ۱ */
+.wave-layer1 {
+  background: linear-gradient(120deg, rgba(112, 194, 29, 0.15), rgba(255, 255, 255, 0.4), rgba(255, 255, 255, 0.15));
+  background-size: 200% 200%;
+  animation: waveMove 2s linear infinite;
+}
+
+/* لایه ۲ */
+.wave-layer2 {
+  background: linear-gradient(60deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.3), rgba(255, 255, 255, 0.1));
+  background-size: 200% 200%;
+  animation: waveMove 3s linear infinite;
+}
+
+/* لایه ۳ */
+.wave-layer3 {
+  background: linear-gradient(240deg, rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.05));
+  background-size: 200% 200%;
+  animation: waveMove 4s linear infinite;
+}
+
+/* حرکت دامدار */
+@keyframes waveMove {
+  0% {
+    background-position: 0% 0%;
+  }
+
+  50% {
+    background-position: 200% 100%;
+  }
+
+  100% {
+    background-position: 0% 0%;
+  }
+}
+
+/* متن */
+.item-title {
+  font-size: 1.4rem;
+  margin-top: 5px;
+}
+
+.item-text {
+  font-size: 0.95rem;
+  color: #555;
+  max-width: 160px;
+}
+
+/* موجی بالا/پایین عکس‌ها */
+.wave-up {
+  animation: floatWave 2s ease-in-out infinite alternate;
+}
+
+.wave-down {
+  animation: floatWave 2s ease-in-out infinite alternate-reverse;
+}
+
+@keyframes floatWave {
+  0% {
+    transform: translateY(0px);
+  }
+
+  50% {
+    transform: translateY(20px);
+  }
+
+  100% {
+    transform: translateY(0px);
+  }
+}
+
+/* ریسپانسیو */
+@media (max-width: 768px) {
+  .img-wrapper {
+    width: 100px;
+    height: 100px;
+  }
+
+  .item-text {
+    max-width: 120px;
+  }
+
+  .wave-up,
+  .wave-down {
+    animation: none;
+    transform: translateY(0);
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* footerr */
+
+
+.footer-section {
+  position: relative;
+  background: url('imgee/herat/download\ \(4\).jpg') center/cover no-repeat;
+  color: #c09f5d;
+}
+
+.footer-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  /* لایه تاریک */
+}
+
+.footer-link {
+  color: #c09f5d;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-link:hover {
+  color: #fff;
+  padding-left: 5px;
+}

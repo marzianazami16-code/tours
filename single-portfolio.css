@@ -1,0 +1,251 @@
+/* Global Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background-color: #fff;
+
+}
+
+
+
+/* Navbar Base */
+.custom-nav {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    transition: 0.3s;
+}
+
+.custom-nav.scrolled {
+    background: rgba(246, 244, 244, 0.6);
+    backdrop-filter: blur(20px);
+}
+
+/* Nav Links */
+.custom-link {
+    position: relative;
+    color: #111 !important;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* Hover Border */
+.custom-link:hover {
+    border-left: 2px solid #30b40c;
+    border-right: 2px solid #30b40c;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+}
+
+/* Dropdown */
+.custom-dropdown {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(15px);
+    border-radius: 12px;
+    padding: 10px 0;
+    animation: dropdownFade 0.3s ease;
+}
+
+.custom-dropdown .dropdown-item {
+    color: #327812;
+    padding: 10px 18px;
+}
+
+.custom-dropdown .dropdown-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+}
+
+/* Animation */
+@keyframes dropdownFade {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+}
+
+.custom-section {
+    position: relative;
+    /* background: #2d531a; */
+    background: linear-gradient(200deg, #54734e, #070707);
+    border: 10px solid #ffffff;
+    border-radius: 20px;
+    padding: 20px ;
+    margin: 40px auto;
+    overflow: hidden;
+    min-height:600px;
+}
+
+.custom-section::before {
+    content: "";
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    border: 5px solid #00ff00;
+    border-radius: 15px;
+    pointer-events: none;
+}
+
+.stacked-images {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+    margin: auto;
+}
+
+.stacked-images img {
+    width: 100%;
+    border-radius: 15px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    transition: transform 0.5s ease, z-index 0.5s ease, box-shadow 0.5s ease;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* ترتیب تصاویر روی هم */
+.stacked-images img:nth-child(1) {
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.stacked-images img:nth-child(2) {
+    top: 20px;
+    left: 20px;
+    z-index: 2;
+}
+
+.stacked-images img:nth-child(3) {
+    top: 40px;
+    left: 40px;
+    z-index: 3;
+}
+
+/* هاور روی هر تصویر */
+.stacked-images img:hover {
+    transform: scale(1.1) translate(0, -10px);
+    z-index: 10;
+    box-shadow: 0 20px 40px rgba(0, 255, 0, 0.5);
+}
+
+.text-content {
+    /* color: white; */
+    color: #000000;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (max-width: 768px) {
+    .stacked-images {
+        position: static;
+        max-width: 100%;
+    }
+
+    .stacked-images img {
+        position: static;
+        margin-bottom: 15px;
+        transform: scale(1) translate(0, 0) !important;
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* footerr */
+
+
+.footer-section {
+    position: relative;
+    background: url('imgee/herat/download\ \(4\).jpg') center/cover no-repeat;
+    /* color: #fff; */
+    color: #c09f5d;
+}
+
+.footer-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    /* لایه تاریک */
+}
+
+.footer-link {
+    /* color: #ffffffcc; */
+    color: #c09f5d;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-link:hover {
+    color: #fff;
+    
+    padding-left: 5px;
+}

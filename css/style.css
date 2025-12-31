@@ -1,0 +1,422 @@
+/* Global Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background-color: #fff;
+
+}
+
+/* Navbar Base */
+.custom-nav {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    transition: 0.3s;
+}
+
+.custom-nav.scrolled {
+    background: rgba(246, 244, 244, 0.6);
+    backdrop-filter: blur(20px);
+}
+
+/* Nav Links */
+.custom-link {
+    position: relative;
+    color: #111 !important;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* Hover Border */
+.custom-link:hover {
+    border-left: 2px solid #30b40c;
+    border-right: 2px solid #30b40c;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+}
+
+/* Dropdown */
+.custom-dropdown {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(15px);
+    border-radius: 12px;
+    padding: 10px 0;
+    animation: dropdownFade 0.3s ease;
+}
+
+.custom-dropdown .dropdown-item {
+    color: #327812;
+    padding: 10px 18px;
+}
+
+.custom-dropdown .dropdown-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+}
+
+/* Animation */
+@keyframes dropdownFade {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+/* HERO SECTION */
+.hero-section {
+  position: relative;
+  height: 100vh;
+  display: block;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  
+
+}
+
+/* background image (full-screen) — replace path with your main hero bg */
+.hero-section {
+  background: url('../imgee/herat/Herat Afghanistan.jpg') center / cover no-repeat;
+  
+}
+
+/* dark overlay for contrast */
+.hero-section .overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(6,20,14,0.45) 0%, rgba(6,20,14,0.55) 100%);
+  z-index: 1;
+}
+
+/* container content above overlay */
+.hero-section .container,
+.hero-section .row {
+  position: relative;
+  z-index: 2;
+}
+
+/* small top label */
+.small-top {
+  color: rgba(255,255,255,0.85);
+  letter-spacing: 1.6px;
+  font-weight: 600;
+}
+
+/* main title */
+.hero-title {
+  color: #327812;
+  font-size: clamp(2rem, 4.5vw, 4rem);
+  /* font-size: clamp(2rem, 4.5vw, 4rem); responsive */
+  line-height: 1.02;
+  text-shadow: 0 8px 30px rgba(0,0,0,0.5);
+}
+
+/* lead paragraph */
+.hero-section .lead {
+  color: rgba(255,255,255,0.85);
+  max-width: 680px;
+}
+
+/* stat boxes */
+.stat-box {
+  background: rgba(255,255,255,0.06);
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #fff;
+  border-radius: 12px;
+}
+.stat-box h3 {
+  color: #fff;
+  font-weight: 700;
+}
+.stat-box small { color: rgba(255,255,255,0.7); }
+
+/* right image */
+.hero-section img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+/* Responsive adjustments (Bootstrap handles most; small tweaks here) */
+@media (max-width: 991.98px) {
+  .hero-section .col-lg-7 { text-align: center; }
+  .stat-box { margin: 0 auto; max-width: 180px; }
+}
+
+/* Optional smoother entrance (if animate.css not used) */
+.fade-in-up { animation: fadeUp 0.6s ease both; }
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes floating {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* Apply continuous motion */
+.card-floating {
+  animation: floating 2s ease-in-out infinite;
+}
+
+
+
+
+
+
+.card-floating:nth-child(1) {
+  animation-delay: 0s;
+}
+.card-floating:nth-child(2) {
+  animation-delay: 0.7s;
+}
+.card-floating:nth-child(3) {
+  animation-delay: 1.6s;
+}
+.card-floating:nth-child(4) {
+  animation-delay: 2s;
+}
+
+
+ .text-h1 {
+  position: relative;
+  overflow: hidden;
+  display: inline-block;
+  color: #fff;
+}
+
+.text-h1::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(255,255,255,0.7),
+    transparent
+  );
+  animation: goldShine 2.5s infinite;
+}
+
+@keyframes goldShine {
+  0% { left: -100%; }
+  100% { left: 100%; }
+} 
+
+.tour-section {
+  background: #0d0d0d;
+  color: #eee;
+}
+
+/* خط وسط */
+.timeline {
+  position: relative;
+  margin: 0 auto;
+  padding: 20px 0;
+  width: 100%;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 3px;
+  height: 100%;
+  background: #444;
+  transform: translateX(-50%);
+}
+
+/* آیتم‌ها */
+.timeline-item {
+  width: 50%;
+  position: relative;
+  padding: 20px 30px;
+}
+
+.timeline-item .content {
+  background: #111;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+/* نقطه های خط */
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  top: 35px;
+  width: 18px;
+  height: 18px;
+  background: #fff;
+  border-radius: 50%;
+  border: 3px solid #444;
+}
+
+/* سمت چپ */
+.timeline-item.left {
+  left: 0;
+  text-align: right;
+}
+
+.timeline-item.left::before {
+  right: -12px;
+}
+
+/* سمت راست */
+.timeline-item.right {
+  left: 50%;
+}
+
+.timeline-item.right::before {
+  left: -12px;
+}
+
+/* ریسپانسیف موبایل */
+@media (max-width: 768px) {
+  .timeline::before {
+    left: 20px;
+  }
+
+  .timeline-item {
+    width: 100%;
+    left: 0 !important;
+    text-align: left !important;
+    padding-left: 50px;
+  }
+
+  .timeline-item::before {
+    left: 20px !important;
+    right: auto !important;
+  }
+}
+
+/* عکس‌ ها روی هم بیایند */
+.image-overlap img {
+  margin-right: -100px;   /* مقدار هم‌پوشانی – میتونی بیشتر/کمترش کنی */
+  border-radius: 12px;
+  transition: 0.3s ease;
+}
+
+.image-overlap img:hover {
+  transform: scale(1.05);
+  z-index: 5;
+}
+
+
+.services-section {
+  background: #0d0d0d;
+  color: #eee;
+}
+
+.service-card {
+  background: #141414;
+  padding: 60px 20px 25px; /* فضا برای آیکون بالا */
+  border-radius: 15px;
+  text-align: center;
+  border-top: 3px solid rgba(255, 215, 0, 0.2);
+  transition: 0.4s ease;
+  position: relative;
+  overflow: visible; /* مهم */
+  box-shadow: 0 0 25px rgba(0,0,0,0.4);
+}
+
+/* نور لوکس کارت */
+.service-card::before {
+  content: "";
+  position: absolute;
+  top: -100%;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  /* background: radial-gradient(circle at top center, rgba(255, 215, 0, 0.15), transparent 40%); */
+  transition: 0.5s;
+}
+
+.service-card:hover::before {
+  top: 0;
+  left: 0;
+}
+
+
+
+/* آیکون شناور */
+.icon-floating {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #1b1b1b;
+  padding: 15px;
+  border-radius: 50%;
+  border: 2px solid #e6d56a;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.icon-floating i {
+  font-size: 35px;
+  color: #e6d56a;
+}
+
+.service-card h5 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #fff;
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  font-size: 15px;
+  opacity: 0.85;
+}
+
+
+
+
+.footer-section {
+    position: relative;
+    background: url('../imgee/Balkh/h1.jpg') center/cover no-repeat;
+    /* color: #fff; */
+    color: #5a0e0e;
+}
+
+.footer-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55); /* لایه تاریک */
+}
+
+.footer-link {
+    /* color: #ffffffcc; */
+    color: #5a0e0e;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-link:hover {
+    color: #fff;
+    padding-left: 5px;
+}

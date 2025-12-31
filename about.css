@@ -1,0 +1,212 @@
+/* Global Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background-color: #fff;
+
+}
+
+
+
+/* Navbar Base */
+.custom-nav {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    transition: 0.3s;
+}
+
+.custom-nav.scrolled {
+    background: rgba(246, 244, 244, 0.6);
+    backdrop-filter: blur(20px);
+}
+
+/* Nav Links */
+.custom-link {
+    position: relative;
+    color: #111 !important;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* Hover Border */
+.custom-link:hover {
+    border-left: 2px solid #30b40c;
+    border-right: 2px solid #30b40c;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+}
+
+/* Dropdown */
+.custom-dropdown {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(15px);
+    border-radius: 12px;
+    padding: 10px 0;
+    animation: dropdownFade 0.3s ease;
+}
+
+.custom-dropdown .dropdown-item {
+    color: #327812;
+    padding: 10px 18px;
+}
+
+.custom-dropdown .dropdown-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+}
+
+/* Animation */
+@keyframes dropdownFade {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+/* section */
+
+
+
+/* Background image */
+.about-sec {
+  background: linear-gradient(200deg, #344c3d, #070000);
+  position: relative;
+  padding: 80px 0;
+  color: #fff;
+}
+
+/* Image stacking */
+.image-stack {
+  width: 280px;
+  height: 280px;
+  margin: auto;
+  position: relative;
+  background: rgba(255,255,255,0.15);
+}
+
+.stack-img {
+  width: 68%;
+  position: absolute;
+  border-radius: 15px;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.4);
+  animation: rotateAnim 2s;
+}
+
+/* Positions of 3 images */
+.img1 { bottom: 20%; left: 15%; }
+.img2 { bottom: 50%; right:60% ; }
+.img3 { top: 65%; left: 50%; }
+
+/* Rotation animation */
+@keyframes rotateAnim {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* Tourist cards */
+.tour-card {
+  background: rgba(255,255,255,0.15);
+  border-radius: 15px;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255,255,255,0.25);
+  transition: 0.3s;
+}
+
+.tour-card:hover {
+  transform: translateY(-6px);
+  background: rgba(255,255,255,0.25);
+}
+
+/* Responsive (Bootstrap handles layout) */
+@media (max-width: 768px) {
+  .image-stack {
+    width: 220px;
+    height: 220px;
+  }
+  .stack-img {
+    width: 150px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* footerr */
+
+
+.footer-section {
+    position: relative;
+    background: url('imgee/herat/h3.jpg') center/cover no-repeat;
+    /* color: #fff; */
+    color: #30b40c;
+}
+
+.footer-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    /* لایه تاریک */
+}
+
+.footer-link {
+    color: #30b40c;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-link:hover {
+    color: #fff;
+    padding-left: 5px;
+}

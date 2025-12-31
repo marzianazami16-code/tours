@@ -1,0 +1,306 @@
+/* Global Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background-color: #fff;
+
+}
+
+
+
+/* Navbar Base */
+.custom-nav {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    transition: 0.3s;
+}
+
+.custom-nav.scrolled {
+    background: rgba(246, 244, 244, 0.6);
+    backdrop-filter: blur(20px);
+}
+
+/* Nav Links */
+.custom-link {
+    position: relative;
+    color: #111 !important;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* Hover Border */
+.custom-link:hover {
+    border-left: 2px solid #30b40c;
+    border-right: 2px solid #30b40c;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+}
+
+/* Dropdown */
+.custom-dropdown {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(15px);
+    border-radius: 12px;
+    padding: 10px 0;
+    animation: dropdownFade 0.3s ease;
+}
+
+.custom-dropdown .dropdown-item {
+    color: #327812;
+    padding: 10px 18px;
+}
+
+.custom-dropdown .dropdown-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+}
+
+/* Animation */
+@keyframes dropdownFade {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Background */
+.portfolio-hero {
+    height: 80vh;
+    background: url("imgee/abuot/Choman.jpg") center/cover no-repeat;
+    position: relative;
+}
+
+.portfolio-hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    backdrop-filter: blur(10px) brightness(0.3);
+    z-index: 1;
+}
+
+/* Card styling */
+.portfolio-card {
+    position: absolute;
+    z-index: 2;
+    border-radius: 18px;
+    overflow: hidden;
+    padding: 0;
+    transition: 0.4s ease-in-out;
+    cursor: pointer;
+}
+
+.card-img {
+    height: 220px;
+    background-size: cover;
+    background-position: center;
+    filter: brightness(0.85);
+    transition: 0.3s;
+}
+
+.portfolio-card:hover .card-img {
+    transform: scale(1.07);
+    filter: brightness(1);
+}
+
+.card-title {
+    position: absolute;
+    bottom: 15px;
+    left: 20px;
+    color: white;
+    font-size: 26px;
+    z-index:10;
+}
+
+/* ===== POSITIONS FOR LAPTOP + TABLET ===== */
+
+@media (min-width: 768px) {
+
+    /* Center Front */
+    .card-front {
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%, -55%) scale(1.15);
+    }
+
+    /* Back Left */
+    .card-back-left {
+        left: 23%;
+        top: 50%;
+        transform: translate(-60%, -50%) scale(0.9);
+        opacity: 0.9;
+       
+        
+    }
+
+    /* Back Right */
+    .card-back-right {
+        right: 23%;
+        top: 50%;
+        transform: translate(60%, -50%) scale(0.9);
+        opacity: 0.9;
+        
+        
+    }
+
+    /* Far Left */
+    .card-far-left {
+        left: 12%;
+        top: 50%;
+        transform: translate(-70%, -50%) scale(0.75);
+        opacity: 0.9;
+         z-index: 1;
+    }
+
+    /* Far Right */
+    .card-far-right {
+        right: 12%;
+        top: 50%;
+        transform: translate(70%, -50%) scale(0.75);
+        opacity:0.9;
+        z-index: 1;
+    }
+}
+
+/* ===== MOBILE VERSION (≤767px) ===== */
+
+@media (max-width: 767px) {
+    .portfolio-hero {
+        height: auto;
+        padding: 100px 0;
+    }
+
+    .portfolio-card {
+        position: relative !important;
+        transform: none !important;
+        opacity: 1 !important;
+        margin-bottom: 30px;
+    }
+
+    .card-img {
+        height: 180px;
+    }
+
+    .card-title {
+        font-size: 22px;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+.link-white-underline {
+  position: relative;
+  color: white;           /* رنگ متن سفید */
+  text-decoration: none;  /* خط زیر پیش‌فرض برداشته می‌شود */
+  transition: color 0.3s ease;
+}
+
+.link-white-underline::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -3px;           /* فاصله خط از متن */
+  width: 0%;
+  height: 2px;
+  background-color: white; /* رنگ خط */
+  transition: width 0.3s ease;
+}
+
+.link-white-underline:hover {
+  color: #00ff00;          /* تغییر رنگ متن هنگام هاور */
+}
+
+.link-white-underline:hover::after {
+  width: 100%;             /* خط کامل نمایش داده شود */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* footerr */
+
+
+.footer-section {
+    position: relative;
+    background: url('imgee/herat/download\ \(4\).jpg') center/cover no-repeat;
+    color: #c09f5d;
+}
+
+.footer-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    /* لایه تاریک */
+}
+
+.footer-link {
+    color: #c09f5d;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-link:hover {
+    color: #fff;
+    padding-left: 5px;
+}

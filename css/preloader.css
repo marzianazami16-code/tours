@@ -1,0 +1,21 @@
+#preloader {
+    position: fixed;
+    inset: 0;
+    background: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999999;
+    transition: 0.5s;
+}
+
+#preloader img {
+    width: 120px;
+    animation: leafBounce 1.6s infinite ease-in-out;
+}
+
+@keyframes leafBounce {
+    0% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-18px) rotate(5deg); }
+    100% { transform: translateY(0) rotate(0deg); }
+}

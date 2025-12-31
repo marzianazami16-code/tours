@@ -1,0 +1,214 @@
+/* Global Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    background-color: #fff;
+
+}
+
+
+
+/* Navbar Base */
+.custom-nav {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    transition: 0.3s;
+}
+
+.custom-nav.scrolled {
+    background: rgba(246, 244, 244, 0.6);
+    backdrop-filter: blur(20px);
+}
+
+/* Nav Links */
+.custom-link {
+    position: relative;
+    color: #111 !important;
+    padding: 8px 14px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+/* Hover Border */
+.custom-link:hover {
+    border-left: 2px solid #30b40c;
+    border-right: 2px solid #30b40c;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+}
+
+/* Dropdown */
+.custom-dropdown {
+    background: rgba(0, 0, 0, 0.8);
+    backdrop-filter: blur(15px);
+    border-radius: 12px;
+    padding: 10px 0;
+    animation: dropdownFade 0.3s ease;
+}
+
+.custom-dropdown .dropdown-item {
+    color: #327812;
+    padding: 10px 18px;
+}
+
+.custom-dropdown .dropdown-item:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+}
+
+/* Animation */
+@keyframes dropdownFade {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.contact-header {
+  height: 500px;
+  background: #000;
+  display: flex;
+  align-items: center;
+}
+
+/* باکس اصلی */
+.contact-box {
+  width: 80%;
+  height: 100%;
+  margin: auto;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 30px 70px rgba(0,0,0,0.65);
+}
+
+/* اسلایدشو */
+.carousel,
+.carousel-inner,
+.carousel-item {
+  height: 500px;
+}
+
+/* عکس‌ها */
+.object-fit-cover {
+  object-fit: cover;
+  height: 100%;
+}
+
+
+
+@media (max-width: 768px) {
+  .contact-header {
+    height: auto;
+  }
+
+  .carousel-item img {
+    height: 260px;
+  }
+
+  .contact-box {
+    width: 95%;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* footerr */
+
+
+.footer-section {
+    position: relative;
+    background: url('imgee/herat/download\ \(4\).jpg') center/cover no-repeat;
+    color: #c09f5d;
+}
+
+.footer-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    /* لایه تاریک */
+}
+
+.footer-link {
+    color: #c09f5d;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.footer-link:hover {
+    color: #fff;
+    padding-left: 5px;
+}
+
